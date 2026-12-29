@@ -25,4 +25,4 @@ Without setup, the form opens the visitor's email program. To receive messages d
 create a free form endpoint (for example Formspree) and paste its URL into `formEndpoint` in `content/site.json`.
 
 ## Preview on your computer
-Install Node.js, then run: `node build.js` and `npx serve dist`.
+Install Node.js, then run: `node build.js` and `npx serve dist`. 
